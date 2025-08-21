@@ -1,0 +1,6 @@
+@SmartSearchAPI_HostAddress = http://localhost:5180
+
+GET {{SmartSearchAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
